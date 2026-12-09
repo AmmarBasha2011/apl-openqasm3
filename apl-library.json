@@ -1,20 +1,20 @@
 {
-  "name": "openqasm3",
-  "package": "openqasm3",
-  "version": "1.0.0",
-  "title": "مكتبة openqasm3 — مكتبة openqasm3 للغة APL للغة APL",
-  "description": "مكتبة openqasm3 للغة APL. كلمات عربية للغة APL تلف حزمة openqasm3.",
-  "entry": "openqasm3_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "openqasm3"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "openqasm3"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-openqasm3"
+ "name": "openqasm3",
+ "package": "openqasm3",
+ "version": "1.0.0",
+ "title": "مكتبة openqasm3 للغة APL",
+ "description": "مكتبة openqasm3 للغة APL. كلمات عربية للغة APL تلف حزمة openqasm3.",
+ "entry": "openqasm3_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "openqasm3"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "openqasm3"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-openqasm3"
 }
