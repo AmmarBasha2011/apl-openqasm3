@@ -3,7 +3,7 @@
  "package": "openqasm3",
  "version": "1.0.0",
  "title": "مكتبة openqasm3 للغة APL",
- "description": "مكتبة openqasm3 للغة APL. كلمات عربية للغة APL تلف حزمة openqasm3.",
+ "description": "تحليل شيفرة الحوسبة الكمّية بأسماء عربية: الشجرة والزائر والطبع.",
  "entry": "openqasm3_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
